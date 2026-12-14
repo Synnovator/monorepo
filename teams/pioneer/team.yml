@@ -1,0 +1,11 @@
+synnovator_team: "1.0"
+name: "pioneer"
+name_zh: "先锋小队"
+status: recruiting
+leader: "dyz98k"
+members: []
+looking_for:
+  roles:
+    - designer
+    - product
+created_at: "2026-12-14"
